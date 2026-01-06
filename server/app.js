@@ -24,6 +24,7 @@ app.use(rateLimit({
   max: 200
 }));
 
+const PORT = process.env.PORT || 5000;
 
 app.use(bodyParser.json());
 app.set('view engine', 'ejs');
